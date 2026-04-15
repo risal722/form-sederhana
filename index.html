@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form Absensi Anggota Ceotech</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="absensi-container">
+      <div class="header">
+        <h1>ABSENSI KARYAWAN</h1>
+        <p>ARIANSS HOLDINGS</p>
+      </div>
+
+      <form action="#" method="post">
+        <div class="form-group">
+          <label for="nama" class="required">Nama Lengkap</label>
+          <input type="text" id="nama" name="nama" class="form-control" placeholder="Masukkan nama lengkap" required />
+        </div>
+
+        <div class="form-group">
+          <label for="jabatan" class="required">Jabatan</label>
+          <div class="select-wrapper">
+            <select id="jabatan" name="jabatan" class="form-control" required>
+              <option value="" disabled selected>Pilih jabatan</option>
+              <option value="Pengurus">Pengurs</option>
+              <option value="Member">Member</option>
+              <option value="Steering Comite">SC</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="tanggal" class="required">Tanggal Absen</label>
+          <input type="date" id="tanggal" name="tanggal" class="form-control" required />
+        </div>
+
+        <div class="form-group">
+          <label class="required">Status Kehadiran</label>
+          <div class="status-options">
+            <div class="status-option">
+              <input type="radio" id="hadir" name="status" value="hadir" required />
+              <label for="hadir">Hadir</label>
+            </div>
+            <div class="status-option">
+              <input type="radio" id="izin" name="status" value="izin" />
+              <label for="izin">Izin</label>
+            </div>
+            <div class="status-option">
+              <input type="radio" id="sakit" name="status" value="sakit" />
+              <label for="sakit">Sakit</label>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="keterangan">Keterangan (Jika Izin/Sakit)</label>
+          <textarea id="keterangan" name="keterangan" class="form-control" rows="3" placeholder="Masukkan keterangan"></textarea>
+        </div>
+
+        <button type="submit" class="btn-submit">SIMPAN ABSENSI</button>
+      </form>
+    </div>
+    <script>
+      alert('Selamat Datang Di Arianss Holdings');
+    </script>
+  </body>
+</html>
